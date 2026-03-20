@@ -1,0 +1,70 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    color: #1f1f1f;
+  }
+  
+  /* SKY */
+  body {
+    background: linear-gradient(
+        to bottom,
+        #9ed4f2,
+        #cfeeff,
+        #fdfbf7
+    );
+    background-size: 200% 200%;
+    animation: skyShift 25s ease infinite;
+    height: 100vh;
+  }
+
+  @keyframes skyShift {
+    0% { background-position: 50% 0%; }
+    50% { background-position: 50% 100%; }
+    100% { background-position: 50% 0%; }
+  }
+  
+  /* Center everything */
+  .center {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* SUN */
+  .sun {
+    font-size: 140px;
+    text-decoration: none;
+    color: #e6b84a;
+    opacity: 0.95;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    transition: all 0.5s ease;
+  
+    animation: breathe 8s ease-in-out infinite;
+  
+    text-shadow:
+      0 0 12px rgba(230, 184, 74, 0.35),
+      0 0 30px rgba(230, 184, 74, 0.15);
+
+    filter: blur(0.2px);
+    cursor: pointer;
+  }
+
+  @keyframes breathe {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+  }
+  
+  /* Subtle solar glow on hover */
+  .sun:hover {
+    transform: scale(1.08);
+    text-shadow:
+      0 0 25px rgba(230, 184, 74, 0.7),
+      0 0 60px rgba(230, 184, 74, 0.3);
+  }
